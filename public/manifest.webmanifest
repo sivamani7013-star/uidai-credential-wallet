@@ -1,0 +1,9 @@
+{
+  "name": "Identity Wallet - UIDAI Sandbox",
+  "short_name": "Identity Wallet",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f5f8fc",
+  "theme_color": "#123b68",
+  "description": "A demo wallet for viewing and revealing simulated digital credentials."
+}
